@@ -1,0 +1,43 @@
+body {
+    background-color: #d8d2c6;
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 700px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.logo img {
+    width: 120px;
+}
+
+h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #9fbac5;
+    margin: 10px 0 30px;
+}
+
+.content {
+    text-align: left;
+}
+
+h3 {
+    color: #c85c2e;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}

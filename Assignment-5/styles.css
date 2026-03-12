@@ -1,0 +1,29 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.first{
+    background-color:rgb(221, 224, 226);
+    padding:50px;
+}
+.first button{
+    color: white;
+    background-color: rgb(68, 25, 241);
+    padding:5px 8px 5px 8px;
+    border-radius: 10px;
+}
+.second{
+    padding: 50px;    
+    display:flex;
+    justify-content: space-around;
+}
+.second button{
+    color: white;
+    background-color: rgb(98, 97, 97);
+    padding:5px 8px 5px 8px;
+    border-radius: 10px;
+}
+.second div{
+    padding:10px;
+}
